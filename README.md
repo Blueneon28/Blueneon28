@@ -1,43 +1,38 @@
-# Hi there, I'm BlueNeon 👋
+<p>
+<a href="https://fulvian.dev">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="cat-still.webp">
+    <img src="cat.webp" width="100%" alt="Hi, I’m Fulvian. Full-stack engineer. An orange cat on a windowsill above a city at night looks around, stands up and stretches.">
+  </picture>
+</a>
+</p>
 
-I'm a **Software Engineer** with 4 years of experience in building scalable and user-friendly web applications. I love exploring new technologies and applying them in innovative ways to solve real-world problems. Welcome to my GitHub profile!
+I’m Adyatma Fulvian. At [Monk Labs](https://monklabs.io), a venture studio, I turn Figma designs into the screens of its landing page and product apps, and I write the backend changes they need. Before that I spent three and a half years on banking apps.
 
-### 🚀 About Me
-- 🔭 I’m currently working on a **Calorie Tracker** app, an engaging full-stack project that helps users monitor their daily calorie intake and stay healthy.
-- 🌱 I’m learning **TypeScript**, **React**, and **Tailwind CSS** to enhance the front-end experiences of my projects.
-- 💬 Ask me about **JavaScript**, **React**, **Node.js**, **Express**, and **Full-Stack Development**.
-- 👨‍💻 Most of my repositories are based on real-world projects and concepts, showcasing my journey from prototyping to deployment.
-- 📫 How to reach me: [LinkedIn Profile](https://www.linkedin.com/in/adyatmafulvian/).
+The cat above is a 3D model that lives on [fulvian.dev](https://fulvian.dev). It follows you down the page, and you can pet it.
 
-### 💼 Current Work Experience
-I am currently working at **Alpabit Digital Inovasi** as a **Frontend Developer**, a role I've been in for the past 2 years. My responsibilities include:
-- Building and maintaining responsive web applications using modern JavaScript frameworks like **React**.
-- Collaborating closely with designers, backend developers, and product managers to deliver high-quality features.
-- Writing clean, maintainable, and efficient code while ensuring optimal performance and user experience.
-- Implementing UI/UX designs with attention to detail and enhancing user interactions.
+## Work
 
-### 📚 My Skills & Interests
-- **Languages**: JavaScript, TypeScript, HTML, CSS, Python
-- **Frontend**: React, NextJS, React Native, jQuery, Tailwind CSS, Material-UI
-- **Backend**: Node.js, Express.js, Hono, Elysia, Bun, REST APIs
-- **Tools & Platforms**: GitHub, Vercel, Docker, Jest, Webpack
-- **Other Interests**: Cryptocurrencies, FinTech, AI/ML, and Blockchain Technology.
+Most of my code sits in private repositories, so here is what it runs.
 
-### 🛠️ Current Projects
-- **[Calorie Tracker](https://github.com/Blueneon28/calorie-calculator)**: A full-stack web application to track daily calorie intake, with a sleek and responsive UI.
-- **[Petdopter](https://github.com/Blueneon28/PetAdopter-CapstoneProject)**: A pet adoption platform built with React and Node.js, where users can browse and adopt pets from local shelters.
+| Project | What I did |
+| :-- | :-- |
+| [Clippo](https://app.clippo.id) | Rebuilt the clipper app's main screens, from the dashboard and leaderboard to KYC and campaign pages, and set up its Playwright journey tests. |
+| [JuicePB](https://app.juicepb.com) | Built the customer web app: scan a cabinet's QR code to rent a power bank, find cabinets on a map, and top up with QRIS. |
+| [ICBA](https://icbaindonesia.org) and [ICBS](https://icbs-indonesia.com) | Rebuilt the alliance site from its Figma design, built a bilingual articles CMS for it, and made the summit's multi-step registration form. |
+| [SynauLearn](https://app.synaulearn.com) | Built the course screens of a Web3 learning app. Top 12 in APAC at Base Batches 002, Builder Track. |
+| [Skoolcein](https://skoolcein.netlify.app) ([code](https://github.com/Cunguk-Kids/scholarship)) | Built the shared components, and the scholarship, dashboard and voting pages. 1st place, Xellar Track at the LISK Builders Challenge SEA. |
 
-### 🌐 Connect With Me
-- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/adyatmafulvian/)
-- Portfolio: [Personal Website](https://fulviandev.vercel.app/)
+## Tools
 
-### 📈 GitHub Stats
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=Blueneon28&show_icons=true&theme=radical)
+**Web:** TypeScript, React, Next.js, Tailwind CSS, TanStack Query, Playwright
 
-### 📊 Most Used Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Blueneon28&layout=compact&theme=radical)
+**Mobile:** React Native, Flutter
 
-### 🔥 Streak Stats
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Blueneon28&theme=radical)
+**Motion and 3D:** GSAP, Motion, three.js
 
-Thanks for visiting my GitHub profile! Feel free to explore my repositories and contribute to any projects that interest you. Let's build something great together! 🚀
+**Web3:** Wagmi, RainbowKit
+
+## Contact
+
+[fulvian.dev](https://fulvian.dev) · [LinkedIn](https://www.linkedin.com/in/adyatmafulvian) · [hi@fulvian.dev](mailto:hi@fulvian.dev)
