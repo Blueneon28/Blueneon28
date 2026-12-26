@@ -1,4 +1,4 @@
-name: Redraw the contribution city
+name: Redraw the profile cards
 on:
   schedule:
     - cron: "17 1 * * 1"
@@ -10,12 +10,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: node city.mjs
+      - run: node draw.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
           git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Redraw the contribution city"
+          git commit -am "Redraw the profile cards"
           git push
